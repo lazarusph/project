@@ -1,0 +1,22 @@
+{
+    "elite": {
+        "tag_name": "Elite",
+        "tag_link": "https:\/\/github.com\/zetsuya05\/january_2026\/raw\/refs\/heads\/main\/logo-skin-elite-png.png"
+    },
+    "epic": {
+        "tag_name": "Epic",
+        "tag_link": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/Picsart_26-06-21_10-22-00-594.png"
+    },
+    "lightborn": {
+        "tag_name": "Lightborn",
+        "tag_link": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/Picsart_26-06-22_14-01-09-410.png"
+    },
+    "aspirant": {
+        "tag_name": "Aspirant",
+        "tag_link": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/Picsart_26-06-22_14-01-22-803.png"
+    },
+    "legend": {
+        "tag_name": "Legend",
+        "tag_link": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/Picsart_26-06-21_10-22-13-464.png"
+    }
+}

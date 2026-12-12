@@ -1,0 +1,392 @@
+{
+  "Recall": {
+    "1": {
+      "name": "Original",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Classic_Recall_Effect.png/revision/latest/scale-to-width-down/100?cb=20211204090007",
+      "script": "https://github.com/Maharlikoders/Preparation/raw/main/Recalls/Replacement%20to%20Classic%20Recall/Classic%20Recall%20Backup.zip"
+    },
+    "2": {
+      "name": "Lucky Golden Egg",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/52/Lucky_Golden_Egg_Recall_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Golden%20Egg.zip"
+    },
+    "3": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/The_Oriental_Fighters_Recall_Effect.png",
+      "name": "The Oriental Fighters",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Oriental.zip"
+    },
+    "4": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/S.A.B.E.R_Skin_Exclusive_Recall_Effect.png",
+      "name": "S.A.B.E.R Skin Exclusive",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Saber.zip"
+    },
+    "5": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/V.E.N.O.M_Skin_Exclusive_Recall_Effect.png",
+      "name": "V.E.N.O.M Skin Exclusive",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Venom.zip"
+    },
+    "6": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Enticing_Return_Recall_Effect.png",
+      "name": "Enticing Return",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Selena%20Abyss.zip"
+    },
+    "7": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/The_Return_of_The_Sword_Recall_Effect.png",
+      "name": "The Return of The Sword",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Lance%20Hero.zip"
+    },
+    "8": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Dragon_Mark_Recall_Effect.png",
+      "name": "Dragon Mark",
+      "script": "https://github.com/rahasia55/AG-Recall/raw/main/dragon%20mark.zip"
+    },
+    "9": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/4/43/Return_of_Hope_Recall_Effect.png",
+      "name": "Return of Hope",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Aspirant.zip"
+    },
+    "10": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/3b/Blazing_Bounties_Recall_Effect.png",
+      "name": "Blazing Bounties",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Bonty%20Rush.zip"
+    },
+    "11": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Blazing_West_Recall_Effect.png",
+      "name": "Blazing West",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Blazing.zip"
+    },
+    "12": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/M1_Champion_Recalling_Effect.png",
+      "name": "M1 Champion",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Evos.zip"
+    },
+    "13": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Foreboding_Return_Recall_Effect.png",
+      "name": "Foreboding Return",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Moscov%20Abyss.zip"
+    },
+    "14": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Darkest_Return_Recall_Effect.png",
+      "name": "Darkest Return",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Alpha%20Abyss.zip"
+    },
+    "15": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/We_are_here%2C_we_are_waiting_Recall_Effect.png",
+      "name": "We are here, we are waiting",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Transformers.zip"
+    },
+    "16": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/MLBB%20X%20Star%20Wars.png",
+      "name": "MLBB x Star Wars",
+      "script": "https://github.com/WarlitoTools2024/Recall/raw/main/Starwars.zip"
+    },
+    "17": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/Omega%20Esports.jpg",
+      "name": "Omega Esports",
+      "script": "https://github.com/Maharlikoders/Preparation/raw/main/Recalls/Replacement%20to%20Classic%20Recall/Classic%20Recall%20to%20OMG%20Recall%20Effect.zip"
+    },
+    "18": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/Geek%20Fam%20ID.jpg",
+      "name": "Geek Fam ID",
+      "script": "https://github.com/Maharlikoders/Preparation/raw/main/Recalls/Replacement%20to%20Classic%20Recall/Classic%20Recall%20to%20GEEK%20Recall%20Effect.zip"
+    },
+    "19": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/Fnatic%20ONIC%20PH.jpg",
+      "name": "Fnatic ONIC PH",
+      "script": "https://github.com/Maharlikoders/Preparation/raw/main/Recalls/Replacement%20to%20Classic%20Recall/Classic%20Recall%20to%20FNOP%20Recall%20Effect.zip"
+    },
+    "20": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/Falcons%20AP.Bren.jpg",
+      "name": "Falcons AP.Bren",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20FCAP.zip"
+    },
+    "21": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Seal_of_Anvil_Crawlers_Recall_Effect.png/revision/latest/scale-to-width-down/100?cb=20211204084955",
+      "name": "Seal of Anvil Crawlers",
+      "script": "https://github.com/azizboy2007/CHIN-11/raw/main/KLASIK%20SEAL%20OF%20ANVIL.zip"
+    },
+    "22": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Summer_Gala_Recall_Effect.png/revision/latest?cb=20211204085508",
+      "name": "Summer Gala",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20Summer%20Gala.zip"
+    },
+    "23": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Fire_Crown_Recall_Effect.png/revision/latest/scale-to-width-down/100?cb=20211204085112",
+      "name": "Fire Crown",
+      "script": "https://github.com/azizboy2007/CHIN-11/raw/main/KLASIK%20FIRE%20CROWN.zip"
+    },
+    "24": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Recall_Wonder_Park_Recall_Effect.png",
+      "name": "Wonder Park",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20Wonder%20Park.zip"
+    },
+    "25": {
+      "image": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/IMG%20WINGS%20OF%20JUDGEMENT.png",
+      "name": "Wings of Judgement",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20Wings%20of%20Judgment.zip"
+    },
+    "26": {
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/The%20Return%20of%20The%20Exorcists.png",
+      "name": "Return of The Exorcists",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20The%20Return%20of%20EXORCIST.zip"
+    },
+    "27": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/5d/Snowman_Recall_Effect.png/revision/latest?cb=20211204084915",
+      "name": "Snowman",
+      "script": "https://github.com/azizboy2007/BATTLE-EFFECT/raw/main/RECALL%20Snowman.zip"
+    },
+    "28": {
+      "name": "Cosmic Gleam",
+      "image": "https://github.com/lanz132/RECALL-IMG/raw/main/6.jpg",
+      "script": "https://github.com/Mexica23/April_skins/raw/refs/heads/main/gusion_defRecall_legend.zip"
+    },
+    "29": {
+      "name": "Obsidian Blade",
+      "image": "https://github.com/lanz132/RECALL-IMG/raw/main/7.jpg",
+      "script": "https://github.com/Mexi23/April_2026/raw/refs/heads/main/Recall%20Alucard%20Legend%20-%20Classic.zip"
+    },
+    "30": {
+      "name": "Attack on Titan",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/recall/Attack%20on%20Titan.png",
+      "script": "https://github.com/Mexica23/April_2026_3/raw/refs/heads/main/Recall_AoT.zip"
+    }
+  },
+  "Emote": {
+    "1": {
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Genius%21.png/revision/latest/scale-to-width-down/100?cb=20220118062722",
+      "name": "Original",
+      "script": "https://github.com/Maharlikoders/random-files/raw/main/emoji.zip"
+    },
+    "2": {
+      "name": "This is Lans",
+      "image": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/lanspi.png",
+      "script": "https://raw.githubusercontent.com/missnapokita/bagong-custom-skins/main/lans.zip"
+    },
+    "3": {
+      "name": "Paihi",
+      "image": "https://github.com/missnapokita/bagong-custom-skins/blob/main/1784465811775.png?raw=true",
+      "script": "https://github.com/missnapokita/bagong-custom-skins/raw/refs/heads/main/paihi.zip"
+    },
+    "4": {
+      "name": "Kup@l kaba?",
+      "image": "https://github.com/missnapokita/bagong-custom-skins/blob/main/file_00000000e544820b9ef9f73fde4990a8.png?raw=true",
+      "script": "https://github.com/missnapokita/Emote-ni-malupiton/raw/refs/heads/main/kupa%20kaba.zip"
+    },
+    "5": {
+      "name": "Burger ka sakin",
+      "image": "https://i.imgur.com/qx2bbrK.png",
+      "script": "https://github.com/missnapokita/Emote-ni-malupiton/raw/refs/heads/main/burger.zip"
+    },
+    "6": {
+      "name": "Boss?",
+      "image": "https://i.imgur.com/sZYatYe.png",
+      "script": "https://github.com/missnapokita/Emote-ni-malupiton/raw/refs/heads/main/shock.zip"
+    },
+    "7": {
+      "name": "Asar!",
+      "image": "https://github.com/missnapokita/marksman-Feb-25/blob/main/asar1.png?raw=true",
+      "script": "https://github.com/missnapokita/marksman-Feb-25/raw/refs/heads/main/asar2.zip"
+    },
+    "8": {
+      "name": "Hapart <3",
+      "image": "https://raw.githubusercontent.com/missnapokita/marksman-Feb-25/refs/heads/main/hapart1.png",
+      "script": "https://github.com/missnapokita/marksman-Feb-25/raw/refs/heads/main/hapar2t.zip"
+    },
+    "9": {
+      "image": "https://i.imgur.com/n6p9OWN.png",
+      "name": "BINI Aiah",
+      "script": "https://github.com/missnapokita/Fix/raw/main/bini%20aiah%20emote.zip"
+    }
+  },
+  "Eliminations": {
+    "1": {
+      "name": "Original",
+      "image": "https://i.imgur.com/x9jMkVq.png",
+      "script": "https://github.com/missnapokita/2024-eli/raw/main/eli%20backup.zip"
+    },
+    "2": {
+      "name": "K.O",
+      "image": "https://i.imgur.com/XZjNugU.png",
+      "script": "https://github.com/missnapokita/2024-eli/raw/main/k.o%20eli.zip"
+    },
+    "3": {
+      "name": "Knockout",
+      "image": "https://i.imgur.com/nnDPIE0.png",
+      "script": "https://github.com/missnapokita/2024-eli/raw/main/trans%20ko%20eli.zip"
+    },
+    "4": {
+      "name": "KOF K.O",
+      "image": "https://i.imgur.com/VIRRXWs.jpeg",
+      "script": "https://github.com/missnapokita/2024-eli/raw/main/kof%20k.o%20eli.zip"
+    },
+    "5": {
+      "name": "Foreboding Takedown",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Foreboding_Takedown_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Moscov%20Abyss.zip"
+    },
+    "6": {
+      "name": "The Elimination of The Sword",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/ce/The_Elimination_of_The_Sword_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/The%20Sword.zip"
+    },
+    "7": {
+      "name": "Knockout: Uh, Next Time",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Knockout_Uh%2C_Next_Time_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Hello%20Kitty.zip"
+    },
+    "8": {
+      "name": "Enticing Takedown",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/f7/Enticing_Takedown_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Selena%20Abyss.zip"
+    },
+    "9": {
+      "name": "Elimination of the Future",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Elimination_of_the_Future_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Esme%20Hero.zip"
+    },
+    "10": {
+      "name": "Elimination of the Storm",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/7/7e/Elimination_of_the_Storm_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Vale%20Hero.zip"
+    },
+    "11": {
+      "name": "M2 Champion",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/M2_Champion_Elimination_Effect.png",
+      "script": "https://github.com/WarlitoTools2024/Elimination/raw/main/Bren.zip"
+    }
+  },
+  "Notification": {
+    "1": {
+      "name": "Original",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Classic_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/1.zip"
+    },
+    "2": {
+      "name": "Crystal",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/9/9e/Crystal_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/2.zip"
+    },
+    "3": {
+      "name": "Lightborn's Declaration",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Lightborn%27s_Declaration_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/3.zip"
+    },
+    "4": {
+      "name": "Shinto Shrine",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Shinto_Shrine_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/4.zip"
+    },
+    "5": {
+      "name": "Summer Gala",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/c6/Summer_Gala_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/5.zip"
+    },
+    "6": {
+      "name": "Starlight",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Starlight_Notification.png",
+      "script": "https://github.com/lanz132/NOTIFICATION/raw/main/6.zip"
+    }
+  },
+  "Trail": {
+    "1": {
+      "name": "Original",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/8/8e/Classic_Trail_Effect.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/0.zip"
+    },
+    "2": {
+      "name": "Fiend Haunter",
+      "image": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Fiend_Haunter_Exclusive_Trail_Effect.png/revision/latest?cb=20211203174003",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/1.zip"
+    },
+    "3": {
+      "name": "Modena Butterfly",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/2.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/2.zip"
+    },
+    "4": {
+      "name": "Codename S.T.O.R.M",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Codename%20-%20Storm.png",
+      "script": "https://github.com/lanz132/EMOTE/raw/main/3.zip"
+    },
+    "5": {
+      "name": "Obsidian Blade",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Obsidian%20Blade.png",
+      "script": "https://github.com/lanz132/EMOTE/raw/main/4.zip"
+    },
+    "6": {
+      "name": "Conqueror",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Conqueror.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/5.zip"
+    },
+    "7": {
+      "name": "Cosmic Gleam",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Cosmic%20Gleam.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/6.zip"
+    },
+    "8": {
+      "name": "Infernal Blaze",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Infernal%20Blaze.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/7.zip"
+    },
+    "9": {
+      "name": "King of Hell",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/King%20of%20Hell.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/8.zip"
+    },
+    "10": {
+      "name": "Stellar Brilliance",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Stellar%20Brilliance.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/9.zip"
+    },
+    "11": {
+      "name": "Iron Hound",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/10.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/10.zip"
+    },
+    "12": {
+      "name": "Cyber Agent",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/11.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/11.zip"
+    },
+    "13": {
+      "name": "Star Enforcer",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Star%20Enforcer.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/12.zip"
+    },
+    "14": {
+      "name": "Sanctified Flame",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/13.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/13.zip"
+    },
+    "15": {
+      "name": "Ancient Warden",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/14.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/14.zip"
+    },
+    "16": {
+      "name": "Violet Spear",
+      "image": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/15.jpg",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/15.zip"
+    },
+    "17": {
+      "name": "Crimson Lion",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Crimson%20Lion.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/16.zip"
+    },
+    "18": {
+      "name": "Eternal Guardian",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Eternal%20Guardian.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/17.zip"
+    },
+    "19": {
+      "name": "Divine Goddess",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/Dvine%20Goddess.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/18.zip"
+    },
+    "20": {
+      "name": "M4 Glory",
+      "image": "https://github.com/injector-origin/mobile-legends-api/raw/main/assets/preparation/trail/M4%20Glory.png",
+      "script": "https://github.com/lanz132/TRAIL-EFFECTS/raw/main/19.zip"
+    }
+  }
+}

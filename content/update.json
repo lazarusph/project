@@ -1,0 +1,42 @@
+{
+    "Paquito_1": {
+        "hero_name": "Sun",
+        "skin_name": "Celestial Rebel",
+        "icon": "https:\/\/static.wikia.nocookie.net\/mobile-legends\/images\/8\/89\/Hero271-portrait.png\/revision\/latest?cb=20240605114146",
+        "background": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/FB_IMG_1788591469634.jpg",
+        "script_link": "https:\/\/github.com\/Mexi23\/Aug_2026\/raw\/refs\/heads\/main\/sun_def_collectorT.zip",
+        "tag_name": "NEW"
+    },
+    "Chou_1": {
+        "hero_name": "Chou",
+        "skin_name": "Ken Masters",
+        "icon": "https:\/\/static.wikia.nocookie.net\/mobile-legends\/images\/e\/ed\/Hero261-portrait.png\/revision\/latest?cb=20220525164846",
+        "background": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/chou_ken_mlbb_sf6_splash_art_by_dsfsdfsdfew134_dm4zqc7-pre.jpg",
+        "script_link": "https:\/\/raw.githubusercontent.com\/missnapokita\/june26-image\/main\/chou%20ken.zip",
+        "tag_name": "NEW"
+    },
+    "Argus_1": {
+        "hero_name": "Argus",
+        "skin_name": "Raiden Maru",
+        "icon": "https:\/\/static.wikia.nocookie.net\/mobile-legends\/images\/a\/ac\/Hero451-portrait.png\/revision\/latest?cb=20220525165226",
+        "background": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/v2ikao3ya7ch1.png",
+        "script_link": "https:\/\/github.com\/Mexi23\/Aug_2026\/raw\/refs\/heads\/main\/helcurt_def_collector.zip",
+        "tag_name": "Collector"
+    },
+    "Balmond_1": {
+        "hero_name": "Balmond",
+        "skin_name": "Vulcan Lionheart",
+        "icon": "https:\/\/static.wikia.nocookie.net\/mobile-legends\/images\/c\/c4\/Hero021-portrait.png\/revision\/latest?cb=20240602234350",
+        "background": "https:\/\/github.com\/lazarusph\/Img\/raw\/refs\/heads\/main\/hllar5fh6w3h1.jpeg",
+        "script_link": "https:\/\/github.com\/Mexi23\/Aug_2026\/raw\/refs\/heads\/main\/balmond_def_collectorT.zip",
+        "tag_name": "Collector"
+    },
+    "Selena_1": {
+        "hero_name": "Selena",
+        "skin_name": "Silverbolt Raiko",
+        "icon": "https:\/\/static.wikia.nocookie.net\/mobile-legends\/images\/a\/a4\/Hero631-portrait.png\/revision\/latest?cb=20240122041957",
+        "background": "https:\/\/github.com\/jutsu2817\/img\/raw\/refs\/heads\/main\/images%20(4).jpeg",
+        "script_link": "https:\/\/github.com\/zetsuya05\/Oct30-2026\/raw\/refs\/heads\/main\/selena_silver.zip",
+        "tag_name": "NEW"
+    }
+}

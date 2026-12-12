@@ -1,0 +1,13 @@
+{
+  "show_update_dialog": true,
+  "show_play_store_update": true,
+  "cancellable": false,
+  "latest_version_code": 6,
+  "latest_version_name": "1.0",
+  "title": "Update Released",
+  "message": "A new HEX GFX update is available.\n\nWhat's new:\n• Improved performance\n• Bug and UI fixes\n• Stability improvements",
+  "github_url": "https://youtu.be/SJBcvBJ6G8A?si=9dV8UED0iHA2hsnR",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hex.gfx",
+  "update_button": "UPDATE NOW",
+  "later_button": "LATER"
+}
