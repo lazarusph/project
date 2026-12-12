@@ -1,0 +1,48 @@
+name: Publish verified HEX content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "tools/build_release.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hex-content-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore signing key
+        env:
+          PRIVATE_KEY_B64: ${{ secrets.HEX_CONTENT_PRIVATE_KEY_B64 }}
+        run: |
+          test -n "$PRIVATE_KEY_B64"
+          printf '%s' "$PRIVATE_KEY_B64" | base64 --decode > "$RUNNER_TEMP/hex-content-private.pem"
+          chmod 600 "$RUNNER_TEMP/hex-content-private.pem"
+
+      - name: Validate, hash and sign catalog
+        run: |
+          python3 tools/build_release.py \
+            --private-key "$RUNNER_TEMP/hex-content-private.pem" \
+            --minimum-app-version 6
+
+      - name: Commit verified release metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add release/manifest.json release/manifest.sig.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish verified HEX content"
+          git push
