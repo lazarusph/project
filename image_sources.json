@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "items": {
+    "enabled": true,
+    "base_url": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/logo-equipment/",
+    "use_name_filename": true,
+    "filename_style": "underscore",
+    "extension": "png",
+    "match_hosts": ["mlbbhub.com"],
+    "overrides": {}
+  },
+  "talents": {
+    "enabled": true,
+    "base_url": "https://raw.githubusercontent.com/nooryoosuf/mlbb-codex/main/public/assets/builders-hub/",
+    "use_name_filename": true,
+    "filename_style": "underscore",
+    "extension": "png",
+    "match_hosts": ["mlbbhub.com"],
+    "overrides": {
+      "Weapons Master": "https://raw.githubusercontent.com/nooryoosuf/mlbb-codex/main/public/assets/builders-hub/weapon_master.png"
+    }
+  },
+  "emblems": {
+    "enabled": true,
+    "base_url": "https://raw.githubusercontent.com/nooryoosuf/mlbb-codex/main/public/assets/builders-hub/",
+    "use_name_filename": true,
+    "filename_style": "underscore",
+    "extension": "png",
+    "match_hosts": ["mlbbhub.com"],
+    "overrides": {
+      "Common Emblem": "https://raw.githubusercontent.com/nooryoosuf/mlbb-codex/main/public/assets/builders-hub/basic_common_emblem.png"
+    }
+  },
+  "spells": {
+    "enabled": true,
+    "base_url": "",
+    "match_hosts": ["mlbbhub.com"],
+    "overrides": {
+      "Aegis": "https://static.wikia.nocookie.net/mobile-legends/images/e/e5/Aegis.png/revision/latest?cb=20220714103353",
+      "Arrival": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Arrival.png/revision/latest?cb=20210912082709",
+      "Execute": "https://static.wikia.nocookie.net/mobile-legends/images/b/b6/Execute.png/revision/latest?cb=20220714103406",
+      "Flameshot": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Flameshot.png/revision/latest?cb=20211203154737",
+      "Flicker": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Flicker.png/revision/latest?cb=20210818154536",
+      "Inspire": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Inspire.png/revision/latest?cb=20220714103424",
+      "Petrify": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Petrify.png/revision/latest?cb=20210818141936",
+      "Purify": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Purify.png/revision/latest?cb=20220714103432",
+      "Retribution": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Retribution.png/revision/latest?cb=20220714103440",
+      "Revitalize": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Revitalize.png/revision/latest?cb=20210912083310",
+      "Sprint": "https://static.wikia.nocookie.net/mobile-legends/images/b/bb/Sprint.png/revision/latest?cb=20220714103448",
+      "Vengeance": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Vengeance.png/revision/latest?cb=20210912082750"
+    }
+  }
+}
