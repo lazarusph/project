@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "revision": 4,
-  "generated_at": "2026-12-13T19:12:46Z",
+  "revision": 5,
+  "generated_at": "2026-12-13T19:26:17Z",
   "minimum_app_version": 6,
   "files": {
     "ads.json": {
@@ -91,7 +91,7 @@
     },
     "transformation_rules.json": {
       "path": "content/transformation_rules.json",
-      "sha256": "67107c974592fabf8964cdae25ed40665d0263d206c747a2eee71beb9795efeb",
+      "sha256": "8eb4750582f58c84f0c3af3c42605ed97128e0db0516f1d690d223a6887960e2",
       "bytes": 746,
       "required": false
     },
