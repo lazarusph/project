@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "rules": [
+    {
+      "id": "yin-eren-source-archives-v1",
+      "enabled": true,
+      "hero": "Yin",
+      "replacement_id": 2136,
+      "replacement_name": "Eren",
+      "target_ids": [2131, 2132, 2133, 2135],
+      "mode": "resource_set",
+      "battle_system_config": true,
+      "minimum_archive_files": 60,
+      "required_entries": [
+        "Art/android/h/hero_yin_skin.unity3d",
+        "Art/android/h/hero_lie_skin.unity3d",
+        "Art/android/y/Yin_lie_skill03_bianshen.unity3d"
+      ],
+      "required_prefixes": [
+        "Art/android/y/Yin_lie_",
+        "Art/android/y/Yin_skill03_"
+      ],
+      "model_scales": [],
+      "table_copies": []
+    }
+  ]
+}
