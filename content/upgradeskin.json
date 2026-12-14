@@ -11068,5 +11068,32 @@
     "background": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/port/kagura.png",
     "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/c77ec03c-mwcyky0j-1-ykpuz-kag-spe-lad-to-legend.zip",
     "id": "kagura_lady_parasol_to_feast_of_enternity"
+  },
+  {
+    "hero_name": "Fists of Valor",
+    "tag_name": "Attack on Titan",
+    "name": "Eren",
+    "portrait": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero1136-portrait.png/revision/latest?cb=20240129101521",
+    "background": "no",
+    "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/ups/2136-to-2132.zip",
+    "id": "yin_fists_of_valor_to_eren"
+  },
+  {
+    "hero_name": "M-World Yin",
+    "tag_name": "Attack on Titan",
+    "name": "Eren",
+    "portrait": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero1136-portrait.png/revision/latest?cb=20240129101521",
+    "background": "no",
+    "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/ups/2136-to-2133.zip",
+    "id": "yin_m_world_to_eren"
+  },
+  {
+    "hero_name": "Eternal Guardian",
+    "tag_name": "Attack on Titan",
+    "name": "Eren",
+    "portrait": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero1136-portrait.png/revision/latest?cb=20240129101521",
+    "background": "no",
+    "script": "https://github.com/Mr-Nutcracker/ntx/releases/download/ups/2136-to-2135.zip",
+    "id": "yin_eternal_guardian_to_eren"
   }
 ]
