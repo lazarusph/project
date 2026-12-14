@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "revision": 5,
-  "generated_at": "2026-12-13T19:26:17Z",
+  "revision": 6,
+  "generated_at": "2026-12-14T08:00:47Z",
   "minimum_app_version": 6,
   "files": {
     "ads.json": {
@@ -79,8 +79,8 @@
     },
     "skin.json": {
       "path": "content/skin.json",
-      "sha256": "22f136abd70a6c8f762859c2ac2fc15644e5f9ad2e7fcde1b6194d9252886b52",
-      "bytes": 333275,
+      "sha256": "07998050f61ab2a7840cbcac476b3240f4273c52dc32c09b3673e9439db4f6ad",
+      "bytes": 333282,
       "required": true
     },
     "tag.json": {
@@ -91,8 +91,8 @@
     },
     "transformation_rules.json": {
       "path": "content/transformation_rules.json",
-      "sha256": "8eb4750582f58c84f0c3af3c42605ed97128e0db0516f1d690d223a6887960e2",
-      "bytes": 746,
+      "sha256": "b1ff6860b2d227f9dff7d0a2956710406b52b4b63a40adb8d12319dad38c9ae2",
+      "bytes": 713,
       "required": false
     },
     "tutorial.json": {
@@ -115,8 +115,8 @@
     },
     "upgradeskin.json": {
       "path": "content/upgradeskin.json",
-      "sha256": "dc430395536f0d7fab9c15479e391a1eb602a81a7ed3a6a6717c2c3a6d60afbe",
-      "bytes": 609825,
+      "sha256": "613250dc87a1167d9e1eee95383d4b4d7e97c40da1fd90dee0684188d597ee14",
+      "bytes": 610992,
       "required": true
     }
   }
