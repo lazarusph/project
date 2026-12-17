@@ -11,15 +11,64 @@
       "target_ids": [2131, 2132, 2133, 2135],
       "mode": "resource_set",
       "battle_system_config": true,
+      "toggleable": true,
+      "toggle_label": "Attack Titan",
+      "toggle_subtitle": "Use Eren's Attack Titan model and ultimate effects",
       "minimum_archive_files": 60,
-      "required_entries": [
-        "Art/android/h/hero_yin_skin.unity3d",
-        "Art/android/h/hero_lie_skin.unity3d",
-        "Art/android/y/Yin_lie_skill03_bianshen.unity3d"
-      ],
+      "required_entries": [],
       "required_prefixes": [
+        "Art/android/h/hero_yin_",
+        "Art/android/h/hero_lie_",
         "Art/android/y/Yin_lie_",
         "Art/android/y/Yin_skill03_"
+      ],
+      "disabled_exclude_entries": [
+        "Art/android/h/hero_lie_skin.unity3d",
+        "Art/android/h/hero_lie_skin_extlow_add.unity3d"
+      ],
+      "disabled_exclude_prefixes": [
+        "Art/android/h/hero_lie_",
+        "Art/android/y/Yin_lie_",
+        "Art/android/y/Yin_skill03_"
+      ],
+      "model_scales": [],
+      "table_copies": []
+    },
+    {
+      "id": "fanny-galactic-starhawk-default-v1",
+      "enabled": true,
+      "hero": "Fanny",
+      "replacement_id": 101713,
+      "replacement_name": "Galactic Starhawk",
+      "target_ids": [
+        1171
+      ],
+      "mode": "resource_set",
+      "battle_system_config": true,
+      "toggleable": true,
+      "toggle_label": "Dual Form",
+      "toggle_subtitle": "Use Galactic Starhawk's Light and Dark transformation forms",
+      "minimum_archive_files": 200,
+      "required_entries": [
+        "Art/android/h/hero_fanny_skin.unity3d",
+        "Art/android/h/hero_fanny_special_skin12_add.unity3d",
+        "Art/android/f/fanny_bianshen_skin12_add.unity3d"
+      ],
+      "required_prefixes": [
+        "Art/android/zzp1_f/",
+        "Art/android/zzp2_f/"
+      ],
+      "disabled_exclude_entries": [
+        "Art/android/h/hero_fanny_special_skin12_add.unity3d",
+        "Art/android/f/FX_UI_EquipmentGrowth_Fanny_Skin12_jindu_add.unity3d",
+        "Art/android/f/fanny_bianshen.unity3d",
+        "Art/android/f/fanny_bianshen_skin12_add.unity3d",
+        "Art/android/f/fanny_skill01_special.unity3d",
+        "Art/android/f/fanny_skill01_special_skin12_add.unity3d"
+      ],
+      "disabled_exclude_prefixes": [
+        "Art/android/zzp1_",
+        "Art/android/zzp2_"
       ],
       "model_scales": [],
       "table_copies": []
