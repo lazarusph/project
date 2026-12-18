@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "revision": 8,
-  "generated_at": "2026-12-17T07:24:22Z",
+  "revision": 9,
+  "generated_at": "2026-12-18T06:56:02Z",
   "minimum_app_version": 6,
   "files": {
     "ads.json": {
@@ -37,8 +37,8 @@
     },
     "maintenance.json": {
       "path": "content/maintenance.json",
-      "sha256": "3b05564f84d6493bd474a9b2659fc3c1f4b6b53494ad238558d56d52946169b0",
-      "bytes": 495,
+      "sha256": "b6624ce005006704082b2380f96304b47d8329a97df46163b368fe835b4f3082",
+      "bytes": 529,
       "required": true
     },
     "notif.json": {
