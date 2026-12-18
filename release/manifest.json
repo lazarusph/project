@@ -2,7 +2,7 @@
   "schema": 1,
   "channel": "stable",
   "revision": 8,
-  "generated_at": "2026-12-18T06:09:48Z",
+  "generated_at": "2026-12-17T07:24:22Z",
   "minimum_app_version": 6,
   "files": {
     "ads.json": {
