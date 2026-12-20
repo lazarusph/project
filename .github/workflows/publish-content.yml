@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "content/**"
+      - "heroes/**"
       - "tools/build_release.py"
   workflow_dispatch:
 
