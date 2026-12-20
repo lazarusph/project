@@ -16,6 +16,7 @@ import os
 import pathlib
 import subprocess
 import tempfile
+from urllib.parse import urlparse
 
 
 REQUIRED_FILES = {
@@ -50,6 +51,47 @@ def parse_args() -> argparse.Namespace:
 def validate_json(path: pathlib.Path) -> None:
     with path.open("r", encoding="utf-8-sig") as stream:
         json.load(stream)
+
+
+def validate_hero_recipe(path: pathlib.Path) -> None:
+    with path.open("r", encoding="utf-8-sig") as stream:
+        document = json.load(stream)
+    if not isinstance(document, dict):
+        raise SystemExit(f"Hero recipe must be an object: {path}")
+    if document.get("schema") != 1 or document.get("engine") != "zip_recipe_v1":
+        raise SystemExit(f"Unsupported hero recipe schema: {path}")
+    if not isinstance(document.get("hero"), str) or not document["hero"].strip():
+        raise SystemExit(f"Hero recipe has no hero name: {path}")
+    conversions = document.get("conversions")
+    if not isinstance(conversions, list) or len(conversions) > 256:
+        raise SystemExit(f"Hero recipe conversions are invalid: {path}")
+    identities: set[tuple[int, int]] = set()
+    for index, row in enumerate(conversions):
+        label = f"{path}: conversion {index + 1}"
+        if not isinstance(row, dict):
+            raise SystemExit(f"{label} must be an object")
+        if not isinstance(row.get("from"), str) or not row["from"].strip():
+            raise SystemExit(f"{label} has no source name")
+        if not isinstance(row.get("to"), str) or not row["to"].strip():
+            raise SystemExit(f"{label} has no replacement name")
+        from_id, to_id = row.get("from_id"), row.get("to_id")
+        if not isinstance(from_id, int) or from_id <= 0 \
+                or not isinstance(to_id, int) or to_id <= 0 or from_id == to_id:
+            raise SystemExit(f"{label} has invalid skin IDs")
+        identity = (from_id, to_id)
+        if identity in identities:
+            raise SystemExit(f"{label} duplicates an existing ID pair")
+        identities.add(identity)
+        if row.get("enabled", True) is False:
+            continue
+        archive = row.get("archive")
+        if not isinstance(archive, str) or len(archive) > 2048:
+            raise SystemExit(f"{label} has no archive URL")
+        parsed = urlparse(archive)
+        if parsed.scheme != "https" or not parsed.netloc \
+                or parsed.username is not None or parsed.password is not None \
+                or not parsed.path.lower().endswith(".zip"):
+            raise SystemExit(f"{label} archive must be an HTTPS ZIP URL")
 
 
 def next_revision(manifest_path: pathlib.Path, explicit: int | None) -> int:
@@ -97,17 +139,26 @@ def main() -> None:
         raise SystemExit(f"Missing content directory: {content_dir}")
 
     files: dict[str, dict[str, object]] = {}
-    for path in sorted(content_dir.glob("*.json")):
+    source_paths = list(sorted(content_dir.glob("*.json")))
+    heroes_dir = content_dir.parent / "heroes"
+    if heroes_dir.is_dir():
+        source_paths.extend(sorted(heroes_dir.glob("*.json")))
+    for path in source_paths:
         validate_json(path)
+        is_hero_recipe = path.parent == heroes_dir
+        if is_hero_recipe:
+            validate_hero_recipe(path)
         payload = path.read_bytes()
-        files[path.name] = {
+        key = f"heroes/{path.name}" if is_hero_recipe else path.name
+        files[key] = {
             "path": path.as_posix(),
             "sha256": hashlib.sha256(payload).hexdigest(),
             "bytes": len(payload),
-            "required": path.name in REQUIRED_FILES,
+            "required": not is_hero_recipe and path.name in REQUIRED_FILES,
         }
 
-    missing = sorted(REQUIRED_FILES.difference(files))
+    content_names = {name for name in files if "/" not in name}
+    missing = sorted(REQUIRED_FILES.difference(content_names))
     if missing:
         raise SystemExit("Missing required content: " + ", ".join(missing))
 
