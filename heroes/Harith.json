@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "engine": "installed_resource_v1",
-  "revision": "harith-bundle-rewrite-2026.12.21-1",
+  "revision": "harith-route-rebind-2026.12.21-2",
   "hero": "Harith",
   "hero_id": 73,
   "codename": "lanbote",
@@ -13,14 +13,14 @@
     "presentation": false
   },
   "skins": [
-    { "name": "Time Traveler", "id": 1731, "variant": "base", "ui_id": 731 },
-    { "name": "Savannah Cat", "id": 1732, "variant": "01", "ui_id": 732 },
-    { "name": "Stardust", "id": 1733, "variant": "02", "ui_id": 733 },
-    { "name": "Fashion Expert", "id": 1734, "variant": "03", "ui_id": 734 },
-    { "name": "Lightborn - Inspirer", "id": 1735, "variant": "04", "ui_id": 735 },
-    { "name": "EVOS Legends", "id": 1736, "variant": "05", "ui_id": 736 },
-    { "name": "Psychic", "id": 1737, "variant": "06", "ui_id": 737 },
-    { "name": "Christmas Carnival", "id": 1738, "variant": "07", "ui_id": 738 },
-    { "name": "Killua", "id": 1739, "variant": "08", "ui_id": 739 }
+    { "name": "Time Traveler", "id": 1731, "variant": "base", "effect_variant": "base", "ui_id": 731 },
+    { "name": "Savannah Cat", "id": 1732, "variant": "01", "effect_variant": "base", "ui_id": 732 },
+    { "name": "Stardust", "id": 1733, "variant": "02", "effect_variant": "02", "ui_id": 733 },
+    { "name": "Fashion Expert", "id": 1734, "variant": "03", "effect_variant": "03", "ui_id": 734 },
+    { "name": "Lightborn - Inspirer", "id": 1735, "variant": "04", "effect_variant": "04", "ui_id": 735 },
+    { "name": "EVOS Legends", "id": 1736, "variant": "05", "effect_variant": "05", "ui_id": 736 },
+    { "name": "Psychic", "id": 1737, "variant": "06", "effect_variant": "06", "ui_id": 737 },
+    { "name": "Christmas Carnival", "id": 1738, "variant": "07", "effect_variant": "07", "ui_id": 738 },
+    { "name": "Killua", "id": 1739, "variant": "08", "effect_variant": "08", "ui_id": 739 }
   ]
 }
