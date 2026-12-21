@@ -147,11 +147,14 @@ def validate_installed_resource_recipe(path: pathlib.Path, document: dict) -> No
     for index, skin in enumerate(skins):
         label = f"{path}: skin {index + 1}"
         if not isinstance(skin, dict) \
-                or set(skin).difference({"name", "id", "variant", "ui_id"}):
+                or set(skin).difference({
+                    "name", "id", "variant", "effect_variant", "ui_id"
+                }):
             raise SystemExit(f"{label} has unsupported metadata")
         name = skin.get("name")
         skin_id = skin.get("id")
         variant = skin.get("variant")
+        effect_variant = skin.get("effect_variant", variant)
         ui_id = skin.get("ui_id")
         if not isinstance(name, str) or not name.strip() or len(name) > 96:
             raise SystemExit(f"{label} has an invalid name")
@@ -163,6 +166,9 @@ def validate_installed_resource_recipe(path: pathlib.Path, document: dict) -> No
                 or re.fullmatch(r"base|[0-9]{2}", variant) is None \
                 or variant in variants:
             raise SystemExit(f"{label} has an invalid or duplicate variant")
+        if not isinstance(effect_variant, str) \
+                or re.fullmatch(r"base|[0-9]{2}", effect_variant) is None:
+            raise SystemExit(f"{label} has an invalid effect_variant")
         ids.add(skin_id)
         ui_ids.add(ui_id)
         variants.add(variant)
