@@ -1,171 +1,26 @@
 {
-  "schema": 1,
-  "engine": "zip_recipe_v1",
-  "revision": "harith-2026.12.20-1",
+  "schema": 2,
+  "engine": "installed_resource_v1",
+  "revision": "harith-installed-2026.12.20-1",
   "hero": "Harith",
+  "hero_id": 73,
+  "codename": "lanbote",
   "enabled": true,
-  "fallback_to_catalog": true,
-  "notes": "Declarative install routes only. This file cannot execute Java or shell commands.",
-  "conversions": [
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Stardust",
-      "to_id": 1733,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_stardust.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Fashion Expert",
-      "to_id": 1734,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_515.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Lightborn - Inspirer",
-      "to_id": 1735,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_lightborn.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "EVOS Legends",
-      "to_id": 1736,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_evos.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Psychic",
-      "to_id": 1737,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_collector.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Christmas Carnival",
-      "to_id": 1738,
-      "archive": "https://github.com/tin0521/mge/raw/main/harith_christmas.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Harith",
-      "from_id": 1731,
-      "to": "Killua",
-      "to_id": 1739,
-      "archive": "https://github.com/Mexica23/April_2026_3/raw/refs/heads/main/harith_def_hunter.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Fashion Expert",
-      "from_id": 1734,
-      "to": "Backup",
-      "to_id": 1731,
-      "archive": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Harith/Harith%20515/Harith%20515%20Backup.zip",
-      "presentation": { "enabled": false }
-    },
-    {
-      "from": "Fashion Expert",
-      "from_id": 1734,
-      "to": "Psychic",
-      "to_id": 1737,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20515%20to%20collector.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Fashion Expert",
-      "from_id": 1734,
-      "to": "EVOS Legends",
-      "to_id": 1736,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20515%20to%20evos.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Fashion Expert",
-      "from_id": 1734,
-      "to": "Killua",
-      "to_id": 1739,
-      "archive": "https://cdn.jsdelivr.net/gh/azizboy2007/SKIN-UPGRADE@main/Harith%20Basic%20to%20HXH(New).zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Savannah Cat",
-      "from_id": 1732,
-      "to": "Backup",
-      "to_id": 1731,
-      "archive": "https://cdn.jsdelivr.net/gh/WarlitoTools2024/Mage@main/Harith%20Backup.zip",
-      "presentation": { "enabled": false }
-    },
-    {
-      "from": "Savannah Cat",
-      "from_id": 1732,
-      "to": "Psychic",
-      "to_id": 1737,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20normal%20to%20collector.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Savannah Cat",
-      "from_id": 1732,
-      "to": "EVOS Legends",
-      "to_id": 1736,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20normal%20to%20evos.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Savannah Cat",
-      "from_id": 1732,
-      "to": "Killua",
-      "to_id": 1739,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/MLBB-X-HXH-SKIN@main/harith%20normal%20to%20killua.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Stardust",
-      "from_id": 1733,
-      "to": "Backup",
-      "to_id": 1731,
-      "archive": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Harith/Harith%20Elite/Harith%20Elite%20Backup.zip",
-      "presentation": { "enabled": false }
-    },
-    {
-      "from": "Stardust",
-      "from_id": 1733,
-      "to": "Psychic",
-      "to_id": 1737,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20elite%20to%20collector.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Stardust",
-      "from_id": 1733,
-      "to": "EVOS Legends",
-      "to_id": 1736,
-      "archive": "https://cdn.jsdelivr.net/gh/missnapokita/July-2024-Mage-Up@main/harith%20elite%20to%20evos.zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Stardust",
-      "from_id": 1733,
-      "to": "Killua",
-      "to_id": 1739,
-      "archive": "https://cdn.jsdelivr.net/gh/azizboy2007/SKIN-UPGRADE@main/Harith%20Elite%20to%20HXH(New).zip",
-      "presentation": { "enabled": true }
-    },
-    {
-      "from": "Lightborn - Inspirer",
-      "from_id": 1735,
-      "to": "Killua",
-      "to_id": 1739,
-      "archive": "https://cdn.jsdelivr.net/gh/azizboy2007/SKIN-UPGRADE@main/Harith%20Lighborn%20to%20HXH.zip",
-      "presentation": { "enabled": true }
-    }
+  "policy": {
+    "art": true,
+    "audio": true,
+    "ui": true,
+    "presentation": true
+  },
+  "skins": [
+    { "name": "Time Traveler", "id": 1731, "variant": "base", "ui_id": 731 },
+    { "name": "Savannah Cat", "id": 1732, "variant": "01", "ui_id": 732 },
+    { "name": "Stardust", "id": 1733, "variant": "02", "ui_id": 733 },
+    { "name": "Fashion Expert", "id": 1734, "variant": "03", "ui_id": 734 },
+    { "name": "Lightborn - Inspirer", "id": 1735, "variant": "04", "ui_id": 735 },
+    { "name": "EVOS Legends", "id": 1736, "variant": "05", "ui_id": 736 },
+    { "name": "Psychic", "id": 1737, "variant": "06", "ui_id": 737 },
+    { "name": "Christmas Carnival", "id": 1738, "variant": "07", "ui_id": 738 },
+    { "name": "Killua", "id": 1739, "variant": "08", "ui_id": 739 }
   ]
 }
