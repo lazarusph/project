@@ -14,6 +14,7 @@ import hashlib
 import json
 import os
 import pathlib
+import re
 import subprocess
 import tempfile
 from urllib.parse import urlparse
@@ -58,10 +59,19 @@ def validate_hero_recipe(path: pathlib.Path) -> None:
         document = json.load(stream)
     if not isinstance(document, dict):
         raise SystemExit(f"Hero recipe must be an object: {path}")
-    if document.get("schema") != 1 or document.get("engine") != "zip_recipe_v1":
-        raise SystemExit(f"Unsupported hero recipe schema: {path}")
     if not isinstance(document.get("hero"), str) or not document["hero"].strip():
         raise SystemExit(f"Hero recipe has no hero name: {path}")
+    schema = document.get("schema")
+    engine = document.get("engine")
+    if schema == 2 and engine == "installed_resource_v1":
+        validate_installed_resource_recipe(path, document)
+        return
+    if schema != 1 or engine != "zip_recipe_v1":
+        raise SystemExit(f"Unsupported hero recipe schema: {path}")
+    validate_legacy_zip_recipe(path, document)
+
+
+def validate_legacy_zip_recipe(path: pathlib.Path, document: dict) -> None:
     conversions = document.get("conversions")
     if not isinstance(conversions, list) or len(conversions) > 256:
         raise SystemExit(f"Hero recipe conversions are invalid: {path}")
@@ -92,6 +102,74 @@ def validate_hero_recipe(path: pathlib.Path) -> None:
                 or parsed.username is not None or parsed.password is not None \
                 or not parsed.path.lower().endswith(".zip"):
             raise SystemExit(f"{label} archive must be an HTTPS ZIP URL")
+
+
+def validate_installed_resource_recipe(path: pathlib.Path, document: dict) -> None:
+    allowed_root = {
+        "schema", "engine", "revision", "hero", "hero_id", "codename",
+        "enabled", "policy", "skins", "notes",
+    }
+    unexpected = sorted(set(document).difference(allowed_root))
+    if unexpected:
+        raise SystemExit(
+            f"Installed-resource recipe has unsupported fields {unexpected}: {path}"
+        )
+    hero_id = document.get("hero_id")
+    if not isinstance(hero_id, int) or hero_id <= 0:
+        raise SystemExit(f"Installed-resource recipe has invalid hero_id: {path}")
+    codename = document.get("codename")
+    if not isinstance(codename, str) \
+            or re.fullmatch(r"[a-z0-9_]{2,64}", codename) is None:
+        raise SystemExit(f"Installed-resource recipe has invalid codename: {path}")
+    revision = document.get("revision")
+    if not isinstance(revision, str) or not revision.strip() or len(revision) > 96:
+        raise SystemExit(f"Installed-resource recipe has invalid revision: {path}")
+    if not isinstance(document.get("enabled", True), bool):
+        raise SystemExit(f"Installed-resource enabled flag must be boolean: {path}")
+
+    policy = document.get("policy", {})
+    if not isinstance(policy, dict) \
+            or set(policy).difference({"art", "audio", "ui", "presentation"}):
+        raise SystemExit(f"Installed-resource policy is invalid: {path}")
+    for name in ("art", "audio", "ui", "presentation"):
+        if name in policy and not isinstance(policy[name], bool):
+            raise SystemExit(f"Installed-resource policy {name} must be boolean: {path}")
+    if policy.get("art", True) is not True:
+        raise SystemExit(f"Installed-resource recipes must include Art: {path}")
+
+    skins = document.get("skins")
+    if not isinstance(skins, list) or not 2 <= len(skins) <= 128:
+        raise SystemExit(f"Installed-resource skin list is invalid: {path}")
+    ids: set[int] = set()
+    ui_ids: set[int] = set()
+    variants: set[str] = set()
+    base_count = 0
+    for index, skin in enumerate(skins):
+        label = f"{path}: skin {index + 1}"
+        if not isinstance(skin, dict) \
+                or set(skin).difference({"name", "id", "variant", "ui_id"}):
+            raise SystemExit(f"{label} has unsupported metadata")
+        name = skin.get("name")
+        skin_id = skin.get("id")
+        variant = skin.get("variant")
+        ui_id = skin.get("ui_id")
+        if not isinstance(name, str) or not name.strip() or len(name) > 96:
+            raise SystemExit(f"{label} has an invalid name")
+        if not isinstance(skin_id, int) or skin_id <= 0 or skin_id in ids:
+            raise SystemExit(f"{label} has an invalid or duplicate skin ID")
+        if not isinstance(ui_id, int) or ui_id <= 0 or ui_id in ui_ids:
+            raise SystemExit(f"{label} has an invalid or duplicate UI ID")
+        if not isinstance(variant, str) \
+                or re.fullmatch(r"base|[0-9]{2}", variant) is None \
+                or variant in variants:
+            raise SystemExit(f"{label} has an invalid or duplicate variant")
+        ids.add(skin_id)
+        ui_ids.add(ui_id)
+        variants.add(variant)
+        if variant == "base":
+            base_count += 1
+    if base_count != 1:
+        raise SystemExit(f"Installed-resource recipe needs exactly one base skin: {path}")
 
 
 def next_revision(manifest_path: pathlib.Path, explicit: int | None) -> int:
