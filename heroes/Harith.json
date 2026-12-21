@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "engine": "installed_resource_v1",
-  "revision": "harith-installed-2026.12.20-1",
+  "revision": "harith-bundle-rewrite-2026.12.21-1",
   "hero": "Harith",
   "hero_id": 73,
   "codename": "lanbote",
@@ -10,7 +10,7 @@
     "art": true,
     "audio": true,
     "ui": true,
-    "presentation": true
+    "presentation": false
   },
   "skins": [
     { "name": "Time Traveler", "id": 1731, "variant": "base", "ui_id": 731 },
