@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "revision": 15,
-  "generated_at": "2026-12-22T06:07:00Z",
+  "revision": 16,
+  "generated_at": "2026-12-22T06:49:13Z",
   "minimum_app_version": 6,
   "files": {
     "ads.json": {
@@ -121,8 +121,8 @@
     },
     "heroes/Harith.json": {
       "path": "heroes/Harith.json",
-      "sha256": "7f0cebb4a5630e7b9610fb6d9d8832d7f5b9fb3a37fd87285b5beb07baf28be4",
-      "bytes": 1201,
+      "sha256": "335b5b679544dbf13ff59d0672fe1d9d156bc95cb0d5d4316ac4e5511b2869f1",
+      "bytes": 1208,
       "required": false
     }
   }
